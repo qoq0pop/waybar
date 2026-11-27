@@ -1,0 +1,14 @@
+{
+    "name": "desktop-clock",
+    "layer": "bottom",
+    "position": "top",
+    "margin-top": 90,
+    "exclusive": false,
+    "passthrough": true,
+    "modules-center": ["clock"],
+    "clock": {
+        "interval": 1,
+        "tooltip": false,
+        "format": "{:%H:%M}"
+    }
+}

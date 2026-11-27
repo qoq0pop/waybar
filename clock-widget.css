@@ -1,0 +1,36 @@
+* {
+    font-family: "Inter", "SF Pro Display", sans-serif;
+    border: none;
+    box-shadow: none;
+    background: none;
+    background-color: transparent;
+}
+
+window#waybar,
+window.desktop-clock,
+.desktop-clock,
+.desktop-clock > box,
+.modules-left,
+.modules-center,
+.modules-right,
+#clock,
+#clock label {
+    background: none;
+    background-color: rgba(0, 0, 0, 0);
+    box-shadow: none;
+    border: none;
+}
+
+#clock,
+#clock label {
+    font-size: 96px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    /* Лёгкое матовое стекло, которое видно и на белом, и на тёмном фоне */
+    color: rgba(255, 255, 255, 0.7);
+    /* Мягкая тень вокруг цифр для контраста на светлых обоях */
+    text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.2),
+        0 4px 16px rgba(0, 0, 0, 0.2);
+    padding: 10px 20px;
+}
