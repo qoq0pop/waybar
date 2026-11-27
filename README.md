@@ -1,0 +1,2 @@
+# waybar
+niri, waybar, fuzzel,
