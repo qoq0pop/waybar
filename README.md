@@ -1,5 +1,5 @@
 # waybar
-Конфиги для waybar и fuzzel.
+Конфиги для waybar и fuzzel c часами на рабочем столе
 Создавал Gemini для личного использования 
 <img width="1920" height="42" alt="image" src="https://github.com/user-attachments/assets/e6048020-899a-43ea-b8a1-fe68e16af05c" />
 <hr>
